@@ -1,0 +1,48 @@
+{
+  "account": {
+    "ownerName": "Norbek",
+    "balance": 2567.0
+  },
+  "goal": {
+    "title": "Fihd",
+    "targetAmount": 1.0
+  },
+  "transactions": [
+    {
+      "type": "DEPOSIT",
+      "amount": 1.0,
+      "timestamp": "2026-03-12T12:54:31.981381"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 2000.0,
+      "timestamp": "2026-03-12T12:56:54.599598"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 466.0,
+      "timestamp": "2026-03-12T12:57:07.565601"
+    },
+    {
+      "type": "DEPOSIT",
+      "amount": 100.0,
+      "timestamp": "2026-03-12T12:57:10.699112"
+    }
+  ],
+  "tasks": [
+    {
+      "title": "Undegraund",
+      "reward": 100.0,
+      "completed": true,
+      "createdAt": "2026-03-12T12:55:39.131424",
+      "completedAt": "2026-03-12T12:57:10.699022"
+    },
+    {
+      "title": "hgkjlkjh",
+      "reward": 466.0,
+      "completed": true,
+      "createdAt": "2026-03-12T12:56:46.165352",
+      "completedAt": "2026-03-12T12:57:07.565458"
+    }
+  ]
+}

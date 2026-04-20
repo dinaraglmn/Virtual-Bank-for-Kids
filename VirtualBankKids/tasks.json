@@ -1,0 +1,30 @@
+[
+  {
+    "title": "washing the dishes",
+    "reward": 300.0,
+    "completed": true,
+    "createdAt": "2026-02-25T18:42:51.496230",
+    "completedAt": "2026-02-25T18:43:10.175686"
+  },
+  {
+    "title": "Clean room",
+    "reward": 50.0,
+    "completed": true,
+    "createdAt": "2026-02-25T18:57:49.455859",
+    "completedAt": "2026-02-25T18:57:55.787296"
+  },
+  {
+    "title": "Cool eggs",
+    "reward": 100.0,
+    "completed": true,
+    "createdAt": "2026-02-25T18:58:21.372610",
+    "completedAt": "2026-02-25T18:58:26.972167"
+  },
+  {
+    "title": "do the dishes",
+    "reward": 300.0,
+    "completed": true,
+    "createdAt": "2026-02-25T19:07:22.258077",
+    "completedAt": "2026-02-25T19:07:31.357575"
+  }
+]

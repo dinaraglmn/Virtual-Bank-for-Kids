@@ -1,0 +1,37 @@
+[
+  {
+    "type": "DEPOSIT",
+    "amount": 700.0,
+    "timestamp": "2026-02-25T17:33:47.411564"
+  },
+  {
+    "type": "WITHDRAW",
+    "amount": 20.0,
+    "timestamp": "2026-02-25T17:33:55.892045"
+  },
+  {
+    "type": "DEPOSIT",
+    "amount": 300.0,
+    "timestamp": "2026-02-25T18:43:10.175964"
+  },
+  {
+    "type": "DEPOSIT",
+    "amount": 50.0,
+    "timestamp": "2026-02-25T18:57:55.787368"
+  },
+  {
+    "type": "DEPOSIT",
+    "amount": 100.0,
+    "timestamp": "2026-02-25T18:58:26.972283"
+  },
+  {
+    "type": "DEPOSIT",
+    "amount": 1000.0,
+    "timestamp": "2026-02-25T19:06:46.159135"
+  },
+  {
+    "type": "DEPOSIT",
+    "amount": 300.0,
+    "timestamp": "2026-02-25T19:07:31.357914"
+  }
+]
